@@ -28,8 +28,9 @@ para cada um, o veredito com pontuação, as evidências, os indicadores para bl
 | ⚖️ **Veredito explicado** | Pontuação de 0 a 100, com os pontos de cada evidência à vista. |
 | 🔐 **Autenticação e remetente** | Confere SPF, DKIM e DMARC, divergência entre From, Reply-To e Return-Path, e domínio parecido com o de marcas ou da sua empresa. |
 | 🔗 **Links** | Mostra o destino real, desfaz Safe Links e aponta link disfarçado e encurtador. |
-| 📎 **Anexos** | Tipo real do arquivo, SHA-256, macros e executáveis, sem abrir nada. |
-| 🔳 **QR code** | Lê QR code em imagens e em PDF. |
+| 📎 **Anexos** | Tipo real do arquivo, SHA-256, macros e executáveis, inclusive dentro de ZIP, RAR, 7-Zip e ISO. Nada é executado. |
+| 🔳 **QR code** | Lê QR code em imagens, PDF, documentos Office e compactados. |
+| 💬 **Texto com o Copilot** | Prepara a pergunta para você colar no Copilot da empresa e inclui a resposta no parecer. O app não envia nada. |
 | 🧭 **Campanhas** | Marca os e-mails do lote que fazem parte do mesmo ataque. |
 | 🚫 **Indicadores para bloqueio** | Domínios, URLs, IPs e hashes por e-mail, com URLs desarmadas (`hxxps://`, `[.]`). |
 | 📝 **Parecer** | Texto em tópicos, de cada e-mail e do lote inteiro, com recomendações que você pode editar. |
@@ -47,7 +48,7 @@ O veredito é um apoio à análise e não substitui a decisão de quem atende o 
 
 ## Segurança e atualizações
 
-- **O e-mail e os anexos nunca saem do seu computador.** Nenhum link é aberto, nenhum anexo é executado e nada do
+- **O app nunca envia o e-mail nem os anexos.** O texto só vai ao Copilot se você mesmo copiar e colar. Nenhum link é aberto, nenhum anexo é executado e nada do
   e-mail é gravado em disco.
 - **Reputação:** só domínio, link e IP são consultados, e só se você ligar. Se um link traz um endereço de e-mail, apenas
   o endereço do site é consultado. O app nunca pede análise nova nem envia arquivos.

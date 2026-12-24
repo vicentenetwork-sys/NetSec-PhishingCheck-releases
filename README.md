@@ -30,11 +30,11 @@ para cada um, o veredito com pontuação, as evidências, os indicadores para bl
 | 🔗 **Links** | Mostra o destino real, desfaz Safe Links e aponta link disfarçado e encurtador. |
 | 📎 **Anexos** | Tipo real do arquivo, SHA-256, macros e executáveis, inclusive dentro de ZIP, RAR, 7-Zip e ISO. Nada é executado. |
 | 🔳 **QR code** | Lê QR code em imagens, PDF, documentos Office e compactados. |
-| 💬 **Texto com o Copilot** | Prepara a pergunta para você colar no Copilot da empresa e inclui a resposta no parecer. O app não envia nada. |
+| 💬 **Texto com IA** | Prepara a pergunta para você colar na IA que preferir (recomendado: IA corporativa) e inclui a resposta no parecer. O app não envia nada. |
 | 🧭 **Campanhas** | Marca os e-mails do lote que fazem parte do mesmo ataque. |
 | 🚫 **Indicadores para bloqueio** | Domínios, URLs, IPs e hashes por e-mail, com URLs desarmadas (`hxxps://`, `[.]`). |
 | 📝 **Parecer** | Texto em tópicos, de cada e-mail e do lote inteiro, com recomendações que você pode editar. |
-| 🌐 **Reputação (opcional)** | Consulta a idade do domínio, o urlscan e o AbuseIPDB. Vem desligada. |
+| 🌐 **Reputação (opcional)** | Consulta o VirusTotal, o urlscan, o AbuseIPDB e a idade do domínio. Vem desligada, e os três primeiros pedem uma chave sua. Os termos da chave gratuita do VirusTotal não permitem uso na rotina de empresa. |
 
 ## Como usar
 
@@ -48,9 +48,9 @@ O veredito é um apoio à análise e não substitui a decisão de quem atende o 
 
 ## Segurança e atualizações
 
-- **O app nunca envia o e-mail nem os anexos.** O texto só vai ao Copilot se você mesmo copiar e colar. Nenhum link é aberto, nenhum anexo é executado e nada do
-  e-mail é gravado em disco.
-- **Reputação:** só domínio, link e IP são consultados, e só se você ligar. Se um link traz um endereço de e-mail, apenas
+- **O app nunca envia o e-mail nem os anexos.** O texto só vai a uma IA se você mesmo copiar e colar.
+  Nenhum link é aberto, nenhum anexo é executado e nada do e-mail é gravado em disco.
+- **Reputação:** só domínio, link, IP e o hash dos anexos são consultados, e só se você ligar. Se um link traz um endereço de e-mail, apenas
   o endereço do site é consultado. O app nunca pede análise nova nem envia arquivos.
 - **Chaves de API:** ficam cifradas para o seu usuário do Windows.
 - **Atualização:** o app pergunta ao GitHub se há versão nova ao abrir e uma vez por dia (dá para desligar). Nada é
